@@ -4,6 +4,13 @@ Gravity Log is an Android app for measuring and logging local gravitational
 acceleration, `g`. It uses the phone's three-axis accelerometer and can tag
 each reading with coordinates and a city and country.
 
+## Download
+
+[Download the Android APK](https://github.com/mhasan08/GravityLog/releases/latest)
+
+On the release page, download the signed `.apk` file under **Assets** and
+open it on a device running Android 13 or later.
+
 ## Build and run
 
 1. Open the `GravityLog` project folder in Android Studio.
