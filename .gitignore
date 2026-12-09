@@ -1,0 +1,51 @@
+# Android Studio and local SDK settings
+.idea/
+*.iml
+local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle caches and build output
+.gradle/
+.kotlin/
+build/
+out/
+*.apk
+*.aab
+*.ap_
+*.idsig
+output-metadata.json
+
+# Local credentials and signing files
+.env
+.env.*
+secrets.properties
+keystore.properties
+key.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Logs, diagnostics, and private measurement exports
+logs/
+exports/
+*.log
+*.hprof
+*.csv
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*~
